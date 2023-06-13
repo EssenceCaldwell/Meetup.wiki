@@ -3,6 +3,8 @@
 ## Database Schema Design
 ![Schema](https://i.imgur.com/RtNbDln.png)
 
+##MVP
+In this project I have 2 MVP features, which are 'Groups' and 'Events'. In this clone my Group feature has the full Create, Read, Update and Delete functions, while my Events feature only has Create, Read, and Delete. These two features work with each other to make sure that groups and their organizer are able to join and create groups and events. There is validation, meaning you must be logged in or a group owner to to take advantage of some features.
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
